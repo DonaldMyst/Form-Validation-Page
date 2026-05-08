@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form Validation</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <form>
+                <svg xmlns="http://www.w3.org/2000/svg" id="planeIcon" width="24" height="24" viewBox="0 0 24 24" fill="none" 
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" 
+                class="feather feather-navigation"> <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <div class="input-field">
+                        <input type="text" id="contact-name" placeholder="Enter your name">
+                        <span class="icon" id="name-icon"></span>
+                    </div>
+                    <span id="name-error"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>Phone NO.</label>
+                    <div class="input-field">
+                        <input type="tel" placeholder="123 456 7890" id="contact-phone">
+                        <span class="icon" id="phone-icon"></span>
+                    </div>
+                    <span id="phone-error"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>Email</label>
+                    <div class="input-field">
+                        <input type="email" placeholder="Enter Email" id="contact-email">
+                        <span class="icon" id="email-icon"></span>
+                    </div>
+                    <span id="email-error"></span>
+                </div>
+
+                <div class="input-group">
+                    <label>Your Message</label>
+                    <div class="input-field">
+                        <textarea rows="5" placeholder="Enter your message"  id="contact-message"></textarea>
+                        <span class="icon" id="message"></span>
+                    </div>
+                    <span id="message-error"></span>
+                </div>
+
+                <button type="submit">Submit</button>
+                <span id="submit-error"></span>
+            </form>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
